@@ -1,0 +1,16 @@
+{
+  "name": "adventofcode",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "AdventOfCode2026.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "aoc.26.01": "node AdventOfCode2026.js solve --day 1 --input inputs/2026day01.in"
+  },
+  "dependencies": {
+    "yargs": "18.0.0"
+  }
+}
